@@ -69,7 +69,7 @@ export const WOHNUNG_SOURCES: PageSource[] = [
   {
     source: 'genossenschaft',
     name: 'Eisenbahner-BG (EBG)',
-    url: 'https://www.ebg.ch/wohnangebot/',
+    url: 'https://www.ebg.ch/freie-wohnungen/',
     needsPlaywright: false
   },
   {
